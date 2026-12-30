@@ -1,5 +1,5 @@
 # Proactive Insights Demo API
-
+# Proactive Insights Demo API
 A compact FastAPI service designed as a test fixture for repository-level proactive insights.
 
 ## What is included
